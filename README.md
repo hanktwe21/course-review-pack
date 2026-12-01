@@ -37,7 +37,7 @@ Optional: a two-page two-sided A4 cheat sheet (grayscale-safe) for open-note exa
 ## Install (DSH)
 
 ```bash
-git clone https://github.com/<you>/course-review-pack.git
+git clone https://github.com/hanktwe21/course-review-pack.git
 mkdir -p ~/.dsh/skills/course-review-pack
 cp course-review-pack/SKILL.md ~/.dsh/skills/course-review-pack/SKILL.md
 ```
